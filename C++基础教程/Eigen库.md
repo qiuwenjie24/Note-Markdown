@@ -126,7 +126,7 @@ D:/Cpp/Cpp_library/eigen-5.0.0/
             "name": "Win32",
             "includePath": [
                 "${workspaceFolder}/**",
-                "D:/Cpp/Cpp_library/eigen-5.0.0"   // ← 添加这一行
+                "D:/Cpp/Cpp_library/eigen-5.0.0"   // ← 添加这一行（对应放置的位置）
             ],
             "compilerPath": "D:/Cpp/mingw64/bin/g++.exe",
             "cStandard": "c17",
